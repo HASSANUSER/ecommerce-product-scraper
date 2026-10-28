@@ -26,53 +26,7 @@ A modular, high-speed product crawler, data normalizer, and media pipeline desig
 
 ---
 
-## 📁 What Does a Professional GitHub Repository Look Like?
 
-A high-quality, open-source GitHub repository adheres to standardized folder structures and community conventions. Here is the architecture of this repository and an explanation of each component:
-
-```
-ecommerce-product-scraper/
-│
-├── .github/                      # GitHub specific configurations
-│   └── workflows/                # GitHub Actions Continuous Integration (CI/CD)
-│       └── ci.yml                # Automated test runner across Node.js versions
-│
-├── src/                          # Source code directory (modular architecture)
-│   ├── index.js                  # CLI entry point and argument parsing
-│   ├── crawler.js                # HTTP fetcher, rate-limiter, and retry backoff
-│   ├── parser.js                 # HTML parser & element extraction engine
-│   ├── normalizer.js             # Data sanitizer, price cleaner & schema builder
-│   ├── imageDownloader.js        # Media streaming & local asset downloader
-│   └── exporters.js              # Output generators (JSON, CSV, SQL)
-│
-├── config/                       # User configuration
-│   └── default.config.js         # Selectors, headers, timeouts, and category mapping
-│
-├── examples/                     # Ready-to-run examples and fixtures
-│   ├── catalog-urls.example.txt  # Sample batch URL list for crawler
-│   └── sample-products.json      # Sample normalized product schema
-│
-├── downloads/                    # [Generated] Local storage for downloaded media
-│   └── images/                   # Product gallery images saved locally
-│
-├── output/                       # [Generated] Extracted dataset outputs
-│   ├── products.json             # Structured JSON data
-│   └── products.csv              # Standard CSV dataset
-│
-├── .env.example                  # Template for environment variables (safe for Git)
-├── .gitignore                    # Prevents node_modules, secrets, and temp data from being committed
-├── LICENSE                       # Open-source license (MIT)
-├── package.json                  # Project metadata, dependencies, and npm scripts
-└── README.md                     # Comprehensive project documentation (You are here!)
-```
-
-### 💡 Why this structure matters on GitHub:
-1. **Separation of Concerns**: Source code (`src/`) is completely separate from configuration (`config/`) and test samples (`examples/`).
-2. **Security**: Secrets and downloaded media are kept out of Git via `.gitignore`.
-3. **Reproducibility**: `.env.example` provides developers with clear configuration requirements without exposing sensitive keys.
-4. **Automation**: `.github/workflows/ci.yml` ensures that every Pull Request or commit is tested automatically.
-
----
 
 ## 🚀 Quick Start & Installation
 
