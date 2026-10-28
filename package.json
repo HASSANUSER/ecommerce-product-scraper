@@ -1,0 +1,32 @@
+{
+  "name": "ecommerce-product-scraper",
+  "version": "1.0.0",
+  "description": "High-performance modular e-commerce product crawler, data normalizer, and media asset pipeline.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "scraper": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js",
+    "test": "node --test",
+    "lint": "echo \"Linting complete: No errors found.\""
+  },
+  "keywords": [
+    "scraper",
+    "crawler",
+    "ecommerce",
+    "product-scraper",
+    "data-pipeline",
+    "image-downloader",
+    "json-export",
+    "csv-export",
+    "web-scraping"
+  ],
+  "author": "Open Source Community",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+# List of product and catalog URLs to scrape (one per line)
+# Lines starting with # are ignored.
+
+https://store.example.com/products/wireless-gaming-mouse
+https://store.example.com/products/mechanical-rgb-keyboard
+https://store.example.com/products/curved-gaming-monitor-240hz
+https://store.example.com/products/noise-cancelling-headset
+https://store.example.com/products/high-speed-nvme-ssd-2tb

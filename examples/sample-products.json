@@ -1,0 +1,36 @@
+[
+  {
+    "id": "SKU-98241",
+    "name": "Ultra-Fast Wireless Gaming Mouse 26000 DPI",
+    "slug": "ultra-fast-wireless-gaming-mouse-26000-dpi",
+    "price": 89.99,
+    "originalPrice": 119.99,
+    "discountPercent": 25,
+    "brand": "ProGamer",
+    "category": "peripherals",
+    "sku": "SKU-98241",
+    "inStock": true,
+    "thumbnail": "downloads/images/ultra-fast-wireless-gaming-mouse-img-1.jpg",
+    "images": [
+      "https://store.example.com/images/mouse-front.jpg",
+      "https://store.example.com/images/mouse-side.jpg"
+    ],
+    "description": "Ergonomic lightweight esports mouse featuring optical switches and 100-hour battery life.",
+    "specs": [
+      {
+        "key": "Sensor",
+        "value": "Optical 26K DPI"
+      },
+      {
+        "key": "Connectivity",
+        "value": "2.4GHz Wireless & Bluetooth"
+      },
+      {
+        "key": "Weight",
+        "value": "58g"
+      }
+    ],
+    "sourceUrl": "https://store.example.com/products/wireless-gaming-mouse",
+    "scrapedAt": "2026-10-28T21:00:00.000Z"
+  }
+]
