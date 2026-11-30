@@ -167,3 +167,10 @@ Contributions, issues, and feature requests are welcome!
 ## 📄 License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more details.
+
+
+---
+
+<div align="center">
+  <a href="https://github.com/HASSANUSER"><img src="assets/hassan-signature.svg" alt="Built with curiosity by Hassan" width="100%" /></a>
+</div>
